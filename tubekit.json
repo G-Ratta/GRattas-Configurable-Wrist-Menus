@@ -1,0 +1,14 @@
+{
+  "guid": "gratta.wristmenus",
+  "name": "GRatta's Configurable Wrist Menus",
+  "version": "0.1.0",
+  "author": "GRatta",
+  "namespace": "GRatta",
+  "description": "Configurable wrist panels of live text, for any mod to use.",
+  "retubed": "C:\\RETUBED",
+  "tubekit": "1.2.0",
+  "assembly": "ConfigurableWristMenus",
+  "package": {"name": "ConfigurableWristMenus", "files": ["README.md", "api/WristMenuApi.cs"]},
+  "bundles": [],
+  "website": ""
+}
