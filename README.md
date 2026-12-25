@@ -4,16 +4,14 @@
 
 ![Two panels stacked](images/panels.png)
 
-Panels of live text on your wrist, for any mod. Needs TubeKit.
+CWM is a framework for modders to add different menu and gui types around the player's hands
 
-## Players
-Look at your wrist with that hand empty. Each panel has its own page in the wrist menu's **MODS**
-tab: when it shows, which wrist, size, height, background, color, and each line.
-Panels on the same wrist stack; the first one's height places the pile.
+this is just a framework and does not add anything by itself
 
-## Modders
-Copy `WristMenuApi.cs` into your mod's source (no DLL reference needed; your mod still works when
-Configurable Wrist Menus is not installed).
+
+to create a menu, create a script and include it in your dll
+
+below is a code example
 
 ```csharp
 [BepInDependency("gratta.wristmenus", BepInDependency.DependencyFlags.SoftDependency)]
