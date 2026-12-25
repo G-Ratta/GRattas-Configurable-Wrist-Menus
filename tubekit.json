@@ -1,14 +1,16 @@
-{
+﻿{
   "guid": "gratta.wristmenus",
   "name": "GRatta's Configurable Wrist Menus",
-  "version": "0.1.0",
+  "version": "0.5.0",
   "author": "GRatta",
   "namespace": "GRatta",
-  "description": "Configurable wrist panels of live text, for any mod to use.",
+  "description": "Configurable cards of live text on your wrist, for any mod to use.",
   "retubed": "C:\\RETUBED",
   "tubekit": "1.2.0",
   "assembly": "ConfigurableWristMenus",
-  "package": {"name": "ConfigurableWristMenus", "files": ["README.md", "api/WristMenuApi.cs"]},
+  "package": {"name": "ConfigurableWristMenus", "files": ["README.md", "images/panels.png", "api/WristMenuApi.cs", "examples/ExampleStatsMod.cs", "examples/SosigTeamLabels.cs"]},
   "bundles": [],
   "website": ""
 }
+
+
